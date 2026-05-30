@@ -1,0 +1,38 @@
+{
+  "run_at": "2026-05-30T21:23:30.540784",
+  "target_month": "2018-12",
+  "summary": {
+    "total_rules": 3,
+    "triggered": 0,
+    "all_clear": true
+  },
+  "results": [
+    {
+      "rule": "absolute_threshold",
+      "triggered": false,
+      "current_value": 0.0,
+      "threshold": 7.0,
+      "reference_value": null,
+      "message": "[ABSOLUTE THRESHOLD] OK — NPL 0.00% dưới ngưỡng 7.0%.",
+      "severity": "INFO"
+    },
+    {
+      "rule": "yoy_change",
+      "triggered": false,
+      "current_value": 0.0,
+      "threshold": 2.0,
+      "reference_value": 4.91,
+      "message": "[YoY CHANGE] OK — Delta -4.91pp (4.91% → 0.00%), dưới ngưỡng 2.0pp.",
+      "severity": "INFO"
+    },
+    {
+      "rule": "ma3_deviation",
+      "triggered": false,
+      "current_value": 0.0,
+      "threshold": 1.5,
+      "reference_value": 0.09000000000000001,
+      "message": "[MA3 DEVIATION] OK — NPL 0.00%, MA3 = 0.09%, deviation = -0.93σ (ngưỡng 1.5σ).",
+      "severity": "INFO"
+    }
+  ]
+}

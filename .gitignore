@@ -1,0 +1,11 @@
+echo "data/raw/loan.csv
+data/raw/*.csv
+database/
+__pycache__/
+*.pyc
+*.pyo
+*.wal
+.venv/
+.env
+notebooks/__pycache__/
+*.ipynb_checkpoints" > .gitignore

@@ -1,0 +1,7 @@
+run_at,target_month,rule,triggered,severity,current_value,threshold,reference_value
+2026-05-30T21:22:42.809229,2018-12,absolute_threshold,True,CRITICAL,10.5,7.0,
+2026-05-30T21:22:42.809229,2018-12,yoy_change,True,WARNING,10.5,2.0,8.054850379844822
+2026-05-30T21:22:42.809229,2018-12,ma3_deviation,True,WARNING,10.5,1.5,8.493989315894433
+2026-05-30T21:23:30.541788,2018-12,absolute_threshold,False,INFO,0.0,7.0,
+2026-05-30T21:23:30.541788,2018-12,yoy_change,False,INFO,0.0,2.0,4.91
+2026-05-30T21:23:30.541788,2018-12,ma3_deviation,False,INFO,0.0,1.5,0.09000000000000001

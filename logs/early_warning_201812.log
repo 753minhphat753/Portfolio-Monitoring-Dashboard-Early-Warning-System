@@ -1,0 +1,26 @@
+2026-05-30 21:22:42 | INFO     | ============================================================
+2026-05-30 21:22:42 | INFO     | EARLY WARNING SYSTEM — Monthly Run: 2018-12
+2026-05-30 21:22:42 | INFO     | ============================================================
+2026-05-30 21:22:42 | ERROR    | DuckDB connection failed: IO Error: Cannot open file "D:\Projects\Data Analysis\Lending Club Loan Data\database\loan_analysis.duckdb": The process cannot access the file because it is being used by another process.
+
+File is already open in 
+C:\Users\ROG\AppData\Local\Programs\Python\Python311\python.exe (PID 23832)
+2026-05-30 21:22:42 | DEBUG    | Generated 144 rows of synthetic data.
+2026-05-30 21:22:42 | INFO     | Target month: 2018-12 | NPL Rate: 10.50% | Total Loans: 12,079
+2026-05-30 21:22:42 | INFO     | Rules checked: 3 | Triggered: 3 | Clear: 0
+2026-05-30 21:22:42 | WARNING  | 📧 [SIMULATED EMAIL — would be sent to recipients]
+2026-05-30 21:22:42 | INFO     | Email simulated | Recipients: ['risk-analytics@company.com', 'head-of-credit@company.com'] | Subject: 🔴 CRITICAL: Portfolio Early Warning Alert — December 2018
+2026-05-30 21:22:42 | INFO     | Reports exported → alert_results_201812.json, alert_history.csv
+2026-05-30 21:22:42 | INFO     | Monthly check complete.
+2026-05-30 21:22:42 | INFO     | ============================================================
+2026-05-30 21:23:30 | INFO     | ============================================================
+2026-05-30 21:23:30 | INFO     | EARLY WARNING SYSTEM — Monthly Run: 2018-12
+2026-05-30 21:23:30 | INFO     | ============================================================
+2026-05-30 21:23:30 | INFO     | Connected to DuckDB: database/loan_analysis.duckdb
+2026-05-30 21:23:30 | DEBUG    | Loaded 139 rows from mart_monthly_performance.
+2026-05-30 21:23:30 | INFO     | Target month: 2018-12 | NPL Rate: 0.00% | Total Loans: 40,134
+2026-05-30 21:23:30 | INFO     | Rules checked: 3 | Triggered: 0 | Clear: 3
+2026-05-30 21:23:30 | INFO     | ✅ No alerts triggered — no notification sent.
+2026-05-30 21:23:30 | INFO     | Reports exported → alert_results_201812.json, alert_history.csv
+2026-05-30 21:23:30 | INFO     | Monthly check complete.
+2026-05-30 21:23:30 | INFO     | ============================================================

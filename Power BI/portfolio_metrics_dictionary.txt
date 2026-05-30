@@ -1,0 +1,77 @@
+================================================================================
+BẢN MÔ TẢ CHI TIẾT CÁC CỘT DỮ LIỆU (DATA DICTIONARY)
+Dự án: Portfolio Monitoring Dashboard & Early Warning System
+Định dạng: Text Format (Dễ dàng Copy & Paste)
+================================================================================
+
+1. FILE: monthly_performance.csv
+Mục đích: Cung cấp bức tranh tổng quan về hiệu suất danh mục cho vay theo từng tháng giải ngân.
+--------------------------------------------------------------------------------
+* cohort_month        : Tháng giải ngân (Cohort Month) - Mốc thời gian khách hàng được giải ngân khoản vay.
+* total_loans         : Tổng số lượng khoản vay (Total Loans) được phát sinh trong tháng đó.
+* total_balance       : Tổng dư nợ gốc (Total Balance) được giải ngân trong tháng đó.
+* avg_interest_rate   : Lãi suất trung bình (Average Interest Rate) áp dụng cho các khoản vay trong nhóm.
+* npl_accounts        : Số lượng tài khoản nợ xấu (Non-Performing Loan Accounts) - Khoản vay bị quá hạn quá mức cho phép (ví dụ: Charged Off hoặc Default).
+* npl_rate_pct        : Tỷ lệ nợ xấu (NPL Rate Percentage) - Tỷ lệ phần trăm số lượng tài khoản nợ xấu trên tổng số lượng khoản vay.
+* avg_dti             : Tỷ lệ nợ trên thu nhập trung bình (Average Debt-to-Income Ratio) của khách hàng trong tháng đó.
+
+
+2. FILE: vintage_curve.csv
+Mục đích: Theo dõi diễn biến và sự phát triển của nợ xấu lũy kế qua từng tháng tuổi nợ của từng nhóm khách hàng.
+--------------------------------------------------------------------------------
+* cohort_month        : Tháng giải ngân (Cohort Month) - Nhóm khách hàng được phân loại theo tháng phát sinh khoản vay.
+* mob                 : Tháng tuổi nợ (Months on Book) - Số tháng tính từ thời điểm giải ngân (MOB = 0) đến thời điểm quan sát.
+* total_loans         : Tổng số lượng khoản vay ban đầu (Total Loans) của Cohort đó.
+* cumulative_bad_loans: Số lượng khoản vay nợ xấu lũy kế (Cumulative Bad Loans) tính từ lúc giải ngân đến tháng MOB hiện tại.
+* cumulative_bad_rate_pct: Tỷ lệ nợ xấu lũy kế (Cumulative Bad Rate Percentage) - Chỉ số cốt lõi để vẽ đường cong Vintage.
+
+
+3. FILE: roll_rate.csv
+Mục đích: Đo lường tỷ lệ luân chuyển hoặc dịch chuyển trạng thái rủi ro của danh mục qua các chu kỳ thời gian.
+--------------------------------------------------------------------------------
+* cohort_month        : Tháng giải ngân (Cohort Month).
+* risk_bucket         : Phân nhóm rủi ro (Risk Bucket) - Phân loại trạng thái nợ của khách hàng (Ví dụ: GOOD - đang trả tốt, LATE - trễ hạn, BAD - nợ xấu).
+* cnt_current_month   : Số lượng khoản vay (Current Month Count) nằm trong nhóm rủi ro này ở tháng quan sát hiện tại.
+* cnt_prev_month      : Số lượng khoản vay (Previous Month Count) nằm trong nhóm rủi ro này ở tháng liền trước.
+* roll_rate_pct       : Tỷ lệ luân chuyển (Roll Rate Percentage) - Tỷ lệ % thay đổi số lượng khoản vay của nhóm rủi ro đó so với tháng trước.
+
+
+4. FILE: risk_grade_analysis.csv
+Mục đích: Phân tích phân bổ rủi ro và hiệu suất tĩnh dựa trên xếp hạng tín dụng nội bộ của hệ thống.
+--------------------------------------------------------------------------------
+* grade               : Xếp hạng rủi ro (Risk Grade) - Phân loại mức độ rủi ro từ tốt nhất đến rủi ro nhất (Ví dụ: từ A đến G).
+* total_loans         : Tổng số lượng khoản vay (Total Loans) thuộc hạng tín dụng này.
+* total_balance       : Tổng dư nợ gốc (Total Balance) thuộc hạng tín dụng này.
+* avg_interest_rate   : Lãi suất trung bình (Average Interest Rate) áp dụng cho hạng tín dụng này.
+* bad_accounts        : Số lượng tài khoản nợ xấu (Bad Accounts) thuộc hạng tín dụng này.
+* npl_rate            : Tỷ lệ nợ xấu (NPL Rate) đặc trưng của riêng hạng tín dụng đó.
+* avg_dti             : Tỷ lệ nợ trên thu nhập trung bình (Average Debt-to-Income Ratio) của phân lớp khách hàng này.
+
+
+5. FILE: segment_monitoring.csv
+Mục đích: Giám sát danh mục nợ chi tiết sâu (Deep-dive) kết hợp cả yếu tố thời gian (Cohort) và phân lớp rủi ro (Grade).
+--------------------------------------------------------------------------------
+* cohort_month        : Tháng giải ngân (Cohort Month).
+* grade               : Xếp hạng rủi ro (Risk Grade) của khoản vay.
+* total_loans         : Tổng số lượng khoản vay (Total Loans) thuộc phân khúc (Segment) cụ thể này.
+* total_balance       : Tổng dư nợ gốc (Total Balance) của phân khúc này.
+* npl_rate            : Tỷ lệ nợ xấu (NPL Rate) của phân khúc này tại thời điểm quan sát.
+* avg_rate            : Lãi suất trung bình (Average Interest Rate) của phân khúc này.
+
+================================================================================
+Ghi chú viết tắt chuyên ngành (Glossary):
+- Cohort Month         : Tháng giải ngân / Nhóm đồng hành theo thời gian.
+- Months on Book (MOB) : Tháng tuổi nợ của khoản vay tính từ khi giải ngân.
+- Non-Performing Loan  : Nợ xấu (Các khoản nợ khó có khả năng thu hồi).
+- Roll Rate            : Tỷ lệ luân chuyển giữa các nhóm nợ.
+- Risk Bucket          : Nhóm rủi ro / Phân loại trạng thái nợ quá hạn.
+- Risk Grade           : Xếp hạng rủi ro / Phân lớp tín dụng.
+- Debt-to-Income (DTI) : Tỷ lệ nợ trên thu nhập.
+================================================================================
+4 CHART FOR BUILDING DASHBOARD WITH POWER BI:
+================================================================================
+- NPL trend line (Đường xu hướng nợ xấu): Sẽ dùng file monthly_performance.csv. Trục X là cohort_month, trục Y là npl_rate_pct.
+- Vintage curve by cohort (Đường cong nợ xấu theo tháng phát vay): Sẽ dùng vintage_curve.csv. Trục X là mob, trục Y là cumulative_bad_rate_pct, và dùng cohort_month làm Legend (để chia thành nhiều đường line khác nhau).
+- Roll rate heatmap (Bản đồ nhiệt tỷ lệ luân chuyển nhóm nợ): Sẽ dùng roll_rate.csv. Trục dọc là cohort_month, trục ngang là risk_bucket, và giá trị màu sắc (Color saturation) dựa trên roll_rate_pct.
+- Balance by grade/segment (Dư nợ theo phân khúc/xếp hạng rủi ro): Tùy vào độ chi tiết, bạn có thể dùng risk_grade_analysis.csv (nếu chỉ cần tổng quan) hoặc segment_monitoring.csv (nếu muốn xem chi tiết total_balance theo từng cohort_month và grade).
+- Bộ lọc (Filters): Cả 5 file đều chứa sẵn các Dimension (Chiều dữ liệu) cốt lõi là cohort_month và grade để bạn làm filter dùng chung (Cross-filter) cho toàn bộ Dashboard.

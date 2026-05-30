@@ -1,0 +1,45 @@
+D:.
++---data
+|   +---output
+|   |       dim_calendar_cohort.csv
+|   |       monthly_performance.csv
+|   |       risk_grade_analysis.csv
+|   |       roll_rate.csv
+|   |       segment_monitoring.csv
+|   |       vintage_curve.csv
+|   |
+|   \---raw
+|           LCDataDictionary.xlsx
+|           loan.csv
+|
++---database
+|       loan_analysis.duckdb
+|       loan_analysis.duckdb.wal
+|
++---logs
+|       early_warning_201812.log
+|
++---notebooks
+|   |   01_eda.ipynb
+|   |   02.2_earlyWarning.py
+|   |   early_warning_alert.py
+|   |   schema_diagram.png
+|   |   schema_fact_loans.txt
+|   |
+|   \---__pycache__
+|           early_warning_alert.cpython-311.pyc
+|
++---Power BI
+|       Balance by Grade line chart.png
+|       Dashboard_LendingClub.pbix
+|       Early Warning_Delinquency and Roll Rate.png
+|       Metrics.png
+|       NPL Rate Trend.png
+|       portfolio_metrics_dictionary.txt
+|       Slicers.png
+|       Vintage Curve by Cohort.png
+|       Whole Dashboard.png
+|
+\---reports
+        alert_history.csv
+        alert_results_201812.json
